@@ -1,0 +1,26 @@
+{
+  "name": "scholar-ai",
+  "productName": "Scholar AI",
+  "version": "1.0.0",
+  "description": "Study dashboard",
+  "author": "Kim",
+  "main": "main.js",
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/android": "^7.0.0"
+  },
+  "build": {
+    "appId": "com.scholarai.app",
+    "files": [
+      "main.js",
+      "www/**"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.png"
+    }
+  }
+}
